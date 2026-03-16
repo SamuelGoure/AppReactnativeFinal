@@ -1,0 +1,397 @@
+[
+  {
+    "id": "o1",
+    "orderNumber": "FS-20240115-001",
+    "userId": "demo-user",
+    "restaurantId": "r1",
+    "restaurantName": "Bistro Parisien",
+    "restaurantImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2070&auto=format&fit=crop",
+    "items": [
+      {
+        "menuItemId": "d1",
+        "menuItem": {
+          "id": "d1",
+          "name": "Soupe à l'Oignon",
+          "price": 8.5,
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=2071&auto=format&fit=crop"
+        },
+        "quantity": 2,
+        "totalPrice": 17
+      },
+      {
+        "menuItemId": "d4",
+        "menuItem": {
+          "id": "d4",
+          "name": "Boeuf Bourguignon",
+          "price": 18.5,
+          "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=2070&auto=format&fit=crop"
+        },
+        "quantity": 1,
+        "totalPrice": 18.5
+      }
+    ],
+    "status": "delivered",
+    "subtotal": 35.5,
+    "deliveryFee": 3.5,
+    "serviceFee": 0.99,
+    "tip": 0,
+    "discount": 0,
+    "total": 39.99,
+    "paymentMethod": "card",
+    "deliveryAddress": {
+      "id": "addr-1",
+      "label": "Maison",
+      "street": "15 avenue des Champs-Élysées",
+      "city": "Paris",
+      "postalCode": "75008",
+      "country": "France",
+      "latitude": 48.8698,
+      "longitude": 2.3075,
+      "isDefault": true
+    },
+    "estimatedDelivery": "2024-01-15T19:30:00Z",
+    "actualDelivery": "2024-01-15T19:25:00Z",
+    "driverInfo": {
+      "id": "driver-1",
+      "name": "Jean Dupont",
+      "phone": "+33 6 12 34 56 78",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "vehicle": "Scooter",
+      "licensePlate": "AB-123-CD",
+      "rating": 4.9
+    },
+    "timeline": [
+      {
+        "status": "pending",
+        "timestamp": "2024-01-15T18:45:00Z",
+        "message": "Commande reçue"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2024-01-15T18:47:00Z",
+        "message": "Commande confirmée par le restaurant"
+      },
+      {
+        "status": "preparing",
+        "timestamp": "2024-01-15T18:50:00Z",
+        "message": "Préparation en cours"
+      },
+      {
+        "status": "ready",
+        "timestamp": "2024-01-15T19:10:00Z",
+        "message": "Commande prête"
+      },
+      {
+        "status": "picked_up",
+        "timestamp": "2024-01-15T19:12:00Z",
+        "message": "Récupérée par le livreur"
+      },
+      {
+        "status": "delivering",
+        "timestamp": "2024-01-15T19:15:00Z",
+        "message": "En cours de livraison"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2024-01-15T19:25:00Z",
+        "message": "Livrée"
+      }
+    ],
+    "createdAt": "2024-01-15T18:45:00Z",
+    "updatedAt": "2024-01-15T19:25:00Z"
+  },
+  {
+    "id": "o2",
+    "orderNumber": "FS-20240116-002",
+    "userId": "demo-user",
+    "restaurantId": "r2",
+    "restaurantName": "Tokyo Roll",
+    "restaurantImage": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=2070&auto=format&fit=crop",
+    "items": [
+      {
+        "menuItemId": "d12",
+        "menuItem": {
+          "id": "d12",
+          "name": "Edamame",
+          "price": 5,
+          "image": "https://images.unsplash.com/photo-1583933378650-4e4e3fbc8b0b?q=80&w=2070&auto=format&fit=crop"
+        },
+        "quantity": 1,
+        "totalPrice": 5
+      },
+      {
+        "menuItemId": "d16",
+        "menuItem": {
+          "id": "d16",
+          "name": "Sushi Mix",
+          "price": 18,
+          "image": "https://images.unsplash.com/photo-1564489563601-c53cfc451e93?q=80&w=2073&auto=format&fit=crop"
+        },
+        "quantity": 1,
+        "totalPrice": 18
+      },
+      {
+        "menuItemId": "d19",
+        "menuItem": {
+          "id": "d19",
+          "name": "Poke Bowl Saumon",
+          "price": 14,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2080&auto=format&fit=crop"
+        },
+        "quantity": 1,
+        "totalPrice": 14
+      }
+    ],
+    "status": "delivering",
+    "subtotal": 37,
+    "deliveryFee": 2.99,
+    "serviceFee": 0.99,
+    "tip": 2,
+    "discount": 0,
+    "total": 42.98,
+    "paymentMethod": "card",
+    "deliveryAddress": {
+      "id": "addr-1",
+      "label": "Maison",
+      "street": "15 avenue des Champs-Élysées",
+      "city": "Paris",
+      "postalCode": "75008",
+      "country": "France",
+      "latitude": 48.8698,
+      "longitude": 2.3075,
+      "isDefault": true
+    },
+    "estimatedDelivery": "2024-01-16T20:00:00Z",
+    "driverInfo": {
+      "id": "driver-2",
+      "name": "Sophie Martin",
+      "phone": "+33 6 87 65 43 21",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "vehicle": "Vélo électrique",
+      "licensePlate": null,
+      "rating": 4.8,
+      "location": {
+        "latitude": 48.865,
+        "longitude": 2.31
+      }
+    },
+    "timeline": [
+      {
+        "status": "pending",
+        "timestamp": "2024-01-16T19:00:00Z",
+        "message": "Commande reçue"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2024-01-16T19:02:00Z",
+        "message": "Commande confirmée par le restaurant"
+      },
+      {
+        "status": "preparing",
+        "timestamp": "2024-01-16T19:05:00Z",
+        "message": "Préparation en cours"
+      },
+      {
+        "status": "ready",
+        "timestamp": "2024-01-16T19:25:00Z",
+        "message": "Commande prête"
+      },
+      {
+        "status": "picked_up",
+        "timestamp": "2024-01-16T19:28:00Z",
+        "message": "Récupérée par le livreur"
+      },
+      {
+        "status": "delivering",
+        "timestamp": "2024-01-16T19:30:00Z",
+        "message": "En cours de livraison"
+      }
+    ],
+    "createdAt": "2024-01-16T19:00:00Z",
+    "updatedAt": "2024-01-16T19:30:00Z"
+  },
+  {
+    "id": "eb16f556-0e5d-4d02-b3a5-94a6f5a622f3",
+    "orderNumber": "FS-26212603",
+    "userId": "6e486e0e-e361-4f49-9107-d6413a7b899e",
+    "restaurantId": "r1",
+    "restaurantName": "Bistro Parisien",
+    "restaurantImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "restaurantPhone": "+33 1 23 45 67 89",
+    "items": [
+      {
+        "dish": {
+          "id": "d1",
+          "name": "Soupe à l'Oignon",
+          "description": "Soupe à l'oignon gratinée au fromage",
+          "price": 8.5,
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=2071&auto=format&fit=crop",
+          "category": "Entrées",
+          "isAvailable": true,
+          "isPopular": true,
+          "isNew": false,
+          "isVegetarian": true,
+          "isVegan": false,
+          "isSpicy": false,
+          "allergens": [
+            "gluten",
+            "lait"
+          ]
+        },
+        "quantity": 5,
+        "totalPrice": 0
+      }
+    ],
+    "status": "delivered",
+    "subtotal": 0,
+    "deliveryFee": 3.5,
+    "serviceFee": 0.99,
+    "tip": 0,
+    "discount": 0,
+    "promoApplied": null,
+    "total": 4.49,
+    "paymentMethod": "card",
+    "deliveryAddress": "27 boulevard Bessieres",
+    "estimatedDelivery": "2026-03-16T02:36:52.603Z",
+    "driver": {
+      "id": "driver-001",
+      "name": "Thomas D.",
+      "phone": "+33 6 12 34 56 78",
+      "photo": "https://randomuser.me/api/portraits/men/32.jpg",
+      "vehicle": "Vélo électrique",
+      "rating": 4.8
+    },
+    "timeline": [
+      {
+        "status": "pending",
+        "timestamp": "2026-03-16T01:56:52.603Z",
+        "message": "Commande reçue"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2026-03-16T01:57:02.608Z",
+        "message": "Commande confirmée par le restaurant"
+      },
+      {
+        "status": "preparing",
+        "timestamp": "2026-03-16T01:57:12.614Z",
+        "message": "Préparation en cours"
+      },
+      {
+        "status": "ready",
+        "timestamp": "2026-03-16T01:57:32.617Z",
+        "message": "Commande prête"
+      },
+      {
+        "status": "picked_up",
+        "timestamp": "2026-03-16T01:57:42.610Z",
+        "message": "Récupérée par le livreur"
+      },
+      {
+        "status": "delivering",
+        "timestamp": "2026-03-16T01:57:52.616Z",
+        "message": "En cours de livraison"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2026-03-16T01:58:22.614Z",
+        "message": "Livrée"
+      }
+    ],
+    "createdAt": "2026-03-16T01:56:52.603Z",
+    "updatedAt": "2026-03-16T01:58:22.614Z",
+    "actualDelivery": "2026-03-16T01:58:22.614Z"
+  },
+  {
+    "id": "a644582e-c894-4286-95a5-0f71d52a9298",
+    "orderNumber": "FS-27434274",
+    "userId": "6e486e0e-e361-4f49-9107-d6413a7b899e",
+    "restaurantId": "r3",
+    "restaurantName": "Le Burger Gourmet",
+    "restaurantImage": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
+    "restaurantPhone": "+33 1 42 36 12 34",
+    "items": [
+      {
+        "dish": {
+          "id": "b1",
+          "name": "Classic Burger",
+          "description": "Steak haché 150g, cheddar affiné, salade, tomate, oignon rouge, sauce maison",
+          "price": 12.9,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+          "isAvailable": true,
+          "isPopular": true,
+          "isNew": false,
+          "isVegetarian": false,
+          "isVegan": false,
+          "isSpicy": false,
+          "allergens": [
+            "gluten",
+            "lait",
+            "oeuf"
+          ]
+        },
+        "quantity": 1,
+        "totalPrice": 0
+      }
+    ],
+    "status": "delivered",
+    "subtotal": 0,
+    "deliveryFee": 2.99,
+    "serviceFee": 0.99,
+    "tip": 0,
+    "discount": 0,
+    "promoApplied": null,
+    "total": 3.9800000000000004,
+    "paymentMethod": "card",
+    "deliveryAddress": "27 boulevard bessieres",
+    "estimatedDelivery": "2026-03-16T02:52:14.274Z",
+    "driver": {
+      "id": "driver-001",
+      "name": "Thomas D.",
+      "phone": "+33 6 12 34 56 78",
+      "photo": "https://randomuser.me/api/portraits/men/32.jpg",
+      "vehicle": "Vélo électrique",
+      "rating": 4.8
+    },
+    "timeline": [
+      {
+        "status": "pending",
+        "timestamp": "2026-03-16T02:17:14.274Z",
+        "message": "Commande reçue"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2026-03-16T02:17:24.283Z",
+        "message": "Commande confirmée par le restaurant"
+      },
+      {
+        "status": "preparing",
+        "timestamp": "2026-03-16T02:17:34.279Z",
+        "message": "Préparation en cours"
+      },
+      {
+        "status": "ready",
+        "timestamp": "2026-03-16T02:17:54.286Z",
+        "message": "Commande prête"
+      },
+      {
+        "status": "picked_up",
+        "timestamp": "2026-03-16T02:18:04.285Z",
+        "message": "Récupérée par le livreur"
+      },
+      {
+        "status": "delivering",
+        "timestamp": "2026-03-16T02:18:14.290Z",
+        "message": "En cours de livraison"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2026-03-16T02:18:44.277Z",
+        "message": "Livrée"
+      }
+    ],
+    "createdAt": "2026-03-16T02:17:14.274Z",
+    "updatedAt": "2026-03-16T02:18:44.277Z",
+    "actualDelivery": "2026-03-16T02:18:44.277Z"
+  }
+]

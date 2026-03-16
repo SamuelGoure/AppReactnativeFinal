@@ -1,0 +1,18 @@
+[
+  {
+    "id": "6e486e0e-e361-4f49-9107-d6413a7b899e",
+    "email": "hamza2003@test.com",
+    "password": "hamza2003",
+    "firstName": "Hamza",
+    "lastName": "Bou",
+    "phone": "0650242424",
+    "avatar": "",
+    "addresses": [],
+    "notificationsEnabled": true,
+    "preferences": {
+      "theme": "system",
+      "language": "fr"
+    },
+    "createdAt": "2026-03-16T01:54:46.705Z"
+  }
+]
